@@ -21,6 +21,17 @@ export const asyncRouterMap = [
         component: () => import('@/views/ai-asset-analysis'),
         meta: { title: 'menu.dashboard.aiAssetAnalysis', keepAlive: true, icon: 'appstore', permission: ['dashboard'] }
       },
+      // Emergency kill-switch operator panel (V2 Rule #21 — always accessible).
+      // keepAlive:false so it always mounts fresh and polls from a clean state;
+      // we never want a cached instance presenting stale risk numbers as live.
+      // Placed directly under the landing page so CLOSE ALL / HALT / RESUME are
+      // reachable in one click from anywhere — never buried in a sub-tab.
+      {
+        path: '/emergency',
+        name: 'Emergency',
+        component: () => import('@/views/emergency'),
+        meta: { title: 'menu.dashboard.emergency', keepAlive: false, icon: 'alert', permission: ['dashboard'] }
+      },
       // Unified strategy workspace entry.
       {
         path: '/strategy-center',
