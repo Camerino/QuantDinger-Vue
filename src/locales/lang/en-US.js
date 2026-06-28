@@ -6337,4 +6337,14 @@ export default {
   'profile.mfa.featureRisk': "Checks new devices/locations",
   'profile.mfa.featureRecovery': "Recovery codes included",
 
+  // Trading-mode banner (BC-C2.3b)
+  'tradingMode.live.label': "LIVE TRADING",
+  'tradingMode.live.detail': "Real money — orders execute against your funded account",
+  'tradingMode.paper.label': "Paper trading",
+  'tradingMode.paper.detail': "Simulated — no real money at risk",
+  'tradingMode.unknown.label': "Trading mode unknown",
+  'tradingMode.unknown.detail': "Treat as LIVE until confirmed",
+  'tradingMode.loading': "Checking trading mode…",
+  'tradingMode.endpointTooltip': "Endpoint: {host} (source: {source})",
+
 }

@@ -105,6 +105,7 @@
       <template #footerRender>
         <div style="display: none;"></div>
       </template>
+      <trading-mode-banner />
       <multi-tab v-if="multiTab" />
       <div class="basic-route-view-shell">
         <route-view :key="refreshKey" :keep-alive="multiTab" />
@@ -202,6 +203,7 @@ import defaultSettings from '@/config/defaultSettings'
 import RightContent from '@/components/GlobalHeader/RightContent'
 import SettingDrawer from '@/components/SettingDrawer/SettingDrawer'
 import MultiTab from '@/components/MultiTab'
+import TradingModeBanner from '@/components/TradingModeBanner'
 import RouteView from './RouteView'
 import { Icon } from '@iconify/vue2'
 import logoLight from '@/assets/logo.png'
@@ -214,6 +216,7 @@ export default {
     SettingDrawer,
     RightContent,
     MultiTab,
+    TradingModeBanner,
     RouteView,
     Icon
     // GlobalFooter,
