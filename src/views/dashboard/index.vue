@@ -149,6 +149,8 @@
       </div>
     </div>
 
+    <regime-posture-card />
+
     <div v-if="showSetupGuide && !hideSetupGuide" class="setup-guide-card">
       <div class="setup-guide-copy">
         <div class="setup-guide-title">{{ $t('dashboard.setupGuide.title') }}</div>
@@ -514,9 +516,13 @@ import * as echarts from 'echarts'
 import { getDashboardSummary, getPendingOrders } from '@/api/dashboard'
 import { mapState } from 'vuex'
 import { formatUserDateTime } from '@/utils/userTime'
+import RegimePostureCard from './components/RegimePostureCard.vue'
 
 export default {
   name: 'Dashboard',
+  components: {
+    RegimePostureCard
+  },
   props: {
     hideSetupGuide: {
       type: Boolean,
