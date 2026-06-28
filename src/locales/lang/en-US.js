@@ -6006,6 +6006,16 @@ const locale = {
   'brokerAccounts.col.limitPrice': 'Limit Price',
   'brokerAccounts.col.status': 'Status',
   'brokerAccounts.col.action': 'Action',
+  'brokerAccounts.col.protection': 'Protection',
+  'brokerAccounts.col.protectionProtected': 'Protected',
+  'brokerAccounts.col.protectionNaked': 'No stop',
+  'brokerAccounts.col.protectionRepairing': 'Stop repairing',
+  'brokerAccounts.col.protectionUnavailable': 'Stop status unavailable',
+  'brokerAccounts.protection.tipProtected': 'Broker-side stop attached.',
+  'brokerAccounts.protection.tipProtectedAt': 'Broker-side stop at {price}.',
+  'brokerAccounts.protection.tipNaked': 'This live position has NO broker-side stop (V2 Rule #3 violation).',
+  'brokerAccounts.protection.tipRepairing': 'The stop is being re-placed.',
+  'brokerAccounts.protection.tipUnavailable': 'Stop status could not be verified.',
 
   // ==========================================
   // Author Dashboard - regular users see sales / revenue / rating

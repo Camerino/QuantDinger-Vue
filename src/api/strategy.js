@@ -17,6 +17,7 @@ const api = {
   trades: '/api/strategies/trades',
   positions: '/api/strategies/positions',
   accountPositions: '/api/account/positions',
+  accountPositionsProtection: '/api/account/positions-protection',
   accountSnapshot: '/api/account/snapshot',
   equityCurve: '/api/strategies/equityCurve',
   dryRunDeviation: '/api/strategies/dry-run-deviation',
@@ -160,6 +161,14 @@ export function getStrategyPositions (id) {
 export function getAccountPositions (params = {}) {
   return request({
     url: api.accountPositions,
+    method: 'get',
+    params
+  })
+}
+
+export function getAccountPositionsProtection (params = {}) {
+  return request({
+    url: api.accountPositionsProtection,
     method: 'get',
     params
   })
