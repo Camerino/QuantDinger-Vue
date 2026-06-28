@@ -20,6 +20,7 @@ const api = {
   accountPositionsProtection: '/api/account/positions-protection',
   accountSnapshot: '/api/account/snapshot',
   accountRegimePosture: '/api/account/regime-posture',
+  accountTradingMode: '/api/account/trading-mode',
   equityCurve: '/api/strategies/equityCurve',
   dryRunDeviation: '/api/strategies/dry-run-deviation',
   notifications: '/api/strategies/notifications',
@@ -186,6 +187,14 @@ export function getAccountSnapshot (params = {}) {
 export function getAccountRegimePosture (params = {}) {
   return request({
     url: api.accountRegimePosture,
+    method: 'get',
+    params
+  })
+}
+
+export function getAccountTradingMode (params = {}) {
+  return request({
+    url: api.accountTradingMode,
     method: 'get',
     params
   })

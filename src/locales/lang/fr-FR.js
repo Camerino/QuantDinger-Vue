@@ -6046,4 +6046,14 @@ export default {
   "profile.mfa.featureRisk": "Vérifie les nouveaux appareils/lieux",
   "profile.mfa.featureRecovery": "Codes de récupération inclus",
 
+  // Trading-mode banner (BC-C2.3b)
+  "tradingMode.live.label": "TRADING RÉEL",
+  "tradingMode.live.detail": "Argent réel — les ordres s'exécutent sur votre compte approvisionné",
+  "tradingMode.paper.label": "Trading sur papier",
+  "tradingMode.paper.detail": "Simulé — aucun argent réel en jeu",
+  "tradingMode.unknown.label": "Mode de trading inconnu",
+  "tradingMode.unknown.detail": "À considérer comme RÉEL jusqu'à confirmation",
+  "tradingMode.loading": "Vérification du mode de trading…",
+  "tradingMode.endpointTooltip": "Point d'accès : {host} (source : {source})",
+
 }
